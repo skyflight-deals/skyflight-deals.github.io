@@ -471,5 +471,7 @@ sm = "\n".join(f"  <url><loc>{BASE}/{'' if u=='index.html' else u}</loc><lastmod
 write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}\n</urlset>\n')
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 write(".nojekyll", "")
+# Google Search Console ownership file (do not remove)
+write("google49398e4390b109ee.html", "google-site-verification: google49398e4390b109ee.html")
 
 print(f"Built {len(urls)} pages into {OUT} for {BASE}")
