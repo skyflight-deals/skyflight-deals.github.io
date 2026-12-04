@@ -1,6 +1,6 @@
-# SkyDeal Finder
+# Sky Flight Deals
 
-Flight comparison affiliate site. Live at https://maliknasir851-bot.github.io/skydeal-finder/
+Flight comparison affiliate site. Live at https://skyflight-deals.github.io/
 
 ## How it works
 - `build.py` holds all routes (`ROUTES`) and travel guides (`GUIDES`) and generates every page, the sitemap and robots.txt into `site/`.

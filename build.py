@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Static site generator for SkyDeal Finder (flight affiliate site).
-Usage: python3 build.py https://USERNAME.github.io/skydeal-finder
+"""Static site generator for Sky Flight Deals (flight affiliate site).
+Usage: python3 build.py https://skyflight-deals.github.io
 Outputs everything into ./site
 """
 import json, os, sys, shutil, html, datetime
 
-BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://example.github.io/skydeal-finder").rstrip("/")
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://skyflight-deals.github.io").rstrip("/")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
-SITE = "SkyDeal Finder"
+SITE = "Sky Flight Deals"
 TODAY = datetime.date.today().isoformat()
 YEAR = datetime.date.today().year
 
@@ -255,7 +255,7 @@ def head(title, desc, path, extra_schema=None, depth=0):
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="logo" href="{up}index.html">Sky<span>Deal</span> Finder</a>
+  <a class="logo" href="{up}index.html">Sky<span>Flight</span> Deals</a>
   <nav><a href="{up}flights/index.html">Routes</a><a href="{up}guides/index.html">Travel guides</a><a href="{up}about.html">About</a></nav>
 </div></header>
 """
@@ -452,11 +452,11 @@ urls.insert(0, "index.html")
 
 # Static pages
 static = {
-    "about.html": ("About Us", "About SkyDeal Finder, a free flight comparison site.",
+    "about.html": ("About Us", "About Sky Flight Deals, a free flight comparison site.",
         f"<p>{SITE} is a free flight comparison website. We help travellers, especially those flying between the UAE, Pakistan, Saudi Arabia and the UK, find cheaper fares.</p><p>We are not an airline or travel agent, and we never take payments. When you search, we send you to a trusted booking partner to see live prices and book directly with them.</p>"),
-    "affiliate-disclosure.html": ("Affiliate Disclosure", "How SkyDeal Finder earns money.",
+    "affiliate-disclosure.html": ("Affiliate Disclosure", "How Sky Flight Deals earns money.",
         f"<p>{SITE} is reader-supported. Some links on this site are affiliate links. If you book a flight after clicking one, we may earn a small commission from the booking partner.</p><p>This costs you nothing extra: you pay the same price as booking directly. Commissions help us keep the site free.</p>"),
-    "privacy.html": ("Privacy Policy", "SkyDeal Finder privacy policy.",
+    "privacy.html": ("Privacy Policy", "Sky Flight Deals privacy policy.",
         f"<p>Last updated: {TODAY}</p><h2>What we collect</h2><p>This site does not ask you to create an account and does not collect your name, email or payment details. Your search choices are sent to our booking partner when you click search.</p><h2>Cookies</h2><p>Our booking partners and any embedded widgets may set cookies to track referrals and show prices. Their own privacy policies apply on their sites.</p><h2>Analytics</h2><p>We may use privacy-friendly analytics to count visits. This data is not used to identify you.</p><h2>Changes</h2><p>We may update this policy and will change the date above when we do.</p>"),
 }
 for path, (t, d, b) in static.items():
