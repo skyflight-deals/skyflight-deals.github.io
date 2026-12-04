@@ -3,7 +3,7 @@
    ===================================================================== */
 window.SITE_CONFIG = {
   // 1) Your Travelpayouts partner ID ("marker"), e.g. "612345"
-  marker: "YOUR_MARKER",
+  marker: "611410",
 
   // 2) Booking partner search page (Aviasales via Travelpayouts by default)
   searchBase: "https://www.aviasales.com/search/",

@@ -226,6 +226,16 @@ def head(title, desc, path, extra_schema=None, depth=0):
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Travelpayouts Drive -->
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+  (function () {{
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab","2");
+      script.src = 'https://emrldco.com/NjExNDEw.js?t=611410';
+      document.head.appendChild(script);
+  }})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
