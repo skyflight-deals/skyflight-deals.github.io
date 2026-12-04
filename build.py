@@ -217,7 +217,7 @@ def head(title, desc, path, extra_schema=None, depth=0):
     up = "../" * depth
     canon = f"{BASE}/{path}" if path != "index.html" else f"{BASE}/"
     schemas = [{
-        "@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": f"{BASE}/",
+        "@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": f"{BASE}/", "sameAs": ["https://www.facebook.com/profile.php?id=61596959441630"],
     }]
     if extra_schema:
         schemas += extra_schema
@@ -285,7 +285,8 @@ def foot(depth=0):
     <div><strong>Site</strong>
       <a href="{up}about.html">About</a>
       <a href="{up}affiliate-disclosure.html">Affiliate disclosure</a>
-      <a href="{up}privacy.html">Privacy policy</a></div>
+      <a href="{up}privacy.html">Privacy policy</a>
+      <a href="https://www.facebook.com/profile.php?id=61596959441630" target="_blank" rel="noopener">Follow us on Facebook</a></div>
   </div>
   <p class="small">Prices and availability are set by airlines and travel agencies and can change at any time. We may earn a commission when you book through our links, at no extra cost to you.</p>
   <p class="small">© {YEAR} {SITE}</p>
