@@ -28,6 +28,7 @@ AIRPORTS = {
     "IST": ("Istanbul", "Istanbul Airport", "Türkiye"),
     "DOH": ("Doha", "Hamad International Airport", "Qatar"),
     "BKK": ("Bangkok", "Suvarnabhumi Airport", "Thailand"),
+    "RUH": ("Riyadh", "King Khalid International Airport", "Saudi Arabia"),
 }
 
 GULF_PK = "Emirates, flydubai, PIA and Airblue"
@@ -53,6 +54,8 @@ ROUTES = [
     ("DXB", "IST", "about 5 hours", "Emirates, Turkish Airlines, flydubai and Pegasus", "Plenty of competition keeps Istanbul fares attractive."),
     ("DXB", "BKK", "about 6 hours", "Emirates and Thai Airways", "A favourite holiday route from the UAE."),
     ("LHE", "DXB", "about 3 hours", GULF_PK, "The return leg for Lahore travellers heading back to the UAE."),
+    ("DOH", "LHE", "about 3 hours 30 minutes", "Qatar Airways and PIA", "A key route for Pakistanis working in Qatar, with non-stop flights most days of the week."),
+    ("RUH", "ISB", "about 4 hours 30 minutes", "Saudia, flynas, PIA and Airblue", "A busy route for workers and families travelling between Riyadh and the Islamabad and Rawalpindi area."),
 ]
 
 GUIDES = [
@@ -163,6 +166,43 @@ GUIDES = [
 """,
         "faq": [
             ("Is it cheaper to buy extra baggage online?", "With most airlines, yes. Airport rates for excess baggage are usually higher."),
+        ],
+    },
+    {
+        "slug": "flying-with-kids-uae-to-pakistan",
+        "title": "Flying with Kids from the UAE to Pakistan: A Practical Guide",
+        "desc": "Practical tips for families flying from Dubai, Sharjah or Abu Dhabi to Pakistan with babies and children: booking, seats, packing, airport time and arrival.",
+        "body": """
+<p>For many families in the UAE, the trip home to Pakistan is the highlight of the year. It is also the trip most likely to involve tired children, heavy bags and long queues. The flight itself is short, but a little planning makes the whole day much calmer for everyone.</p>
+<h2>Choose flight times that suit your children</h2>
+<p>Flights between the UAE and Pakistan run around the clock, so you usually have a choice of departure times. Toddlers often sleep well on late-evening flights, while a mid-morning departure can suit older children who get cranky when woken early. Think about the whole journey, including the drive to the airport and the trip from the arrival airport to your family's home, not just the time in the air.</p>
+<p>Direct flights are almost always easier with children than connections, even if a one-stop fare looks slightly cheaper. Busy routes such as <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a> and <a href="../flights/dxb-to-isb.html">Dubai to Islamabad</a> have several non-stop options a day, which gives you more choice of timing.</p>
+<h2>Book early for school holidays and Eid</h2>
+<p>Families tend to travel at the same time: summer, the winter break and the Eid holidays. Seats on the most convenient flights go first, and prices usually rise as the dates approach. If your dates are fixed by the school calendar, set a price alert and book as soon as you see a fare you are happy with. Our guide to the <a href="cheapest-time-to-fly-dubai-to-pakistan.html">cheapest time to fly from Dubai to Pakistan</a> explains which periods to watch.</p>
+<h2>Check the rules for babies before you book</h2>
+<p>Airlines have their own policies for infants, including the minimum age to fly, whether a baby travels on your lap or needs a seat, how many infants one adult can travel with, and what baby equipment is carried free. These differ between airlines and fare types, so read the airline's family travel page and the fare conditions before paying. If you want a bassinet seat, request it as early as possible, as numbers are limited and they are usually allocated on a first-come basis.</p>
+<h2>Keep everyone's documents in order</h2>
+<p>Every child needs their own valid passport, and some families also need to carry supporting papers such as visit visas, residence details or identity documents for the destination country. Requirements can change, so check them with the airline and the relevant authorities well before your trip rather than relying on what worked last year. Keep all passports together in one zipped pouch in your hand luggage.</p>
+<h2>Pack a smart cabin bag</h2>
+<ul>
+<li><strong>Snacks and drinks:</strong> enough for delays, not just the flight time.</li>
+<li><strong>A change of clothes:</strong> for each young child, and a spare top for you.</li>
+<li><strong>Nappies, wipes and a small changing mat:</strong> pack more than you think you need.</li>
+<li><strong>Entertainment:</strong> a charged tablet with downloaded shows, headphones sized for children, and one or two new small toys.</li>
+<li><strong>Medicines:</strong> any regular medicines in their original packaging, kept in hand luggage.</li>
+</ul>
+<p>Families heading home often carry gifts, which makes checked baggage heavy. Weigh bags at home and check your allowance first; our <a href="flight-baggage-tips.html">flight baggage tips</a> cover how to avoid surprise charges.</p>
+<h2>Give yourself extra time at the airport</h2>
+<p>Check-in, security and boarding all take longer with children and strollers. Arrive earlier than you would on your own, and use online check-in where the airline allows it. Many airlines let families with young children board early, so listen out for the announcement. Ask at check-in whether you can take the stroller to the aircraft door.</p>
+<h2>Help small ears during take-off and landing</h2>
+<p>Pressure changes can be uncomfortable for children. Feeding a baby, or giving an older child a drink or something to chew during take-off and descent, often helps. If your child has a cold or an ear problem, speak to a doctor before flying.</p>
+<h2>Plan the arrival</h2>
+<p>Arrival halls in Lahore, Karachi and Islamabad can be busy, especially on peak dates. Arrange for someone to meet you, keep a phone charged with local numbers saved, and have a light layer ready for children if the weather at home is different from the UAE. If you live in the northern emirates, compare fares from Sharjah too, such as <a href="../flights/shj-to-khi.html">Sharjah to Karachi</a>, which can save a long drive with sleepy children.</p>
+""",
+        "faq": [
+            ("Is a direct flight better than a cheaper connecting flight with children?", "Usually, yes. A direct flight avoids a second boarding, a connection risk and extra waiting time, which matters more with young children than a small price difference."),
+            ("Can I get a bassinet seat for my baby?", "Many airlines offer bassinet positions on longer aircraft, but they are limited and depend on the baby's size and the aircraft. Request one as early as possible through the airline."),
+            ("How early should families arrive at the airport?", "Allow more time than you would travelling alone. Check the airline's recommended check-in time and add extra time for strollers, queues and children's needs."),
         ],
     },
 ]
