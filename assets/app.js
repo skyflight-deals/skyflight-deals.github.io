@@ -5,10 +5,16 @@
   const addDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return localISO(d); };
   const ddmm = iso => iso.slice(8, 10) + iso.slice(5, 7);
 
-  const buildUrl = (from, to, depart, ret, pax) =>
-    (cfg.searchBase || "https://www.aviasales.com/search/") +
-    from + ddmm(depart) + to + (ret ? ddmm(ret) : "") + pax +
-    "?marker=" + encodeURIComponent(cfg.marker || "");
+  // Affiliate link via Travelpayouts tracking (same format as their "Create link" tool)
+  const buildUrl = (from, to, depart, ret, pax) => {
+    const target = (cfg.searchBase || "https://www.aviasales.com/search/") +
+      from + ddmm(depart) + to + (ret ? ddmm(ret) : "") + pax;
+    return "https://tp.media/r?campaign_id=" + (cfg.campaignId || 100) +
+      "&marker=" + encodeURIComponent(cfg.marker || "") +
+      "&p=" + (cfg.programId || 4114) +
+      (cfg.trs ? "&trs=" + encodeURIComponent(cfg.trs) : "") +
+      "&u=" + encodeURIComponent(target);
+  };
 
   document.querySelectorAll("form[data-search]").forEach(form => {
     const q = name => form.querySelector(`[name="${name}"]`);

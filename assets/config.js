@@ -1,15 +1,20 @@
 /* =====================================================================
-   SITE SETTINGS — the only file you need to edit after signing up.
+   SITE SETTINGS
    ===================================================================== */
 window.SITE_CONFIG = {
-  // 1) Your Travelpayouts partner ID ("marker"), e.g. "612345"
-  marker: "611432",
+  // Travelpayouts partner ID (account ID shown in the dashboard)
+  marker: "816723",
 
-  // 2) Booking partner search page (Aviasales via Travelpayouts by default)
+  // Travelpayouts project ID for skyflight-deals.github.io
+  trs: "611432",
+
+  // Aviasales program on Travelpayouts
+  campaignId: 100,
+  programId: 4114,
+
+  // Booking partner search page
   searchBase: "https://www.aviasales.com/search/",
 
-  // 3) Optional: paste the <script src="..."> URL of a Travelpayouts widget
-  //    (Tools → Widgets → Price calendar → copy the src inside the code).
-  //    Leave empty to hide the widget box.
+  // Optional: Travelpayouts widget script URL (leave empty to hide)
   widgetSrc: ""
 };
