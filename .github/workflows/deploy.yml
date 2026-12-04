@@ -21,6 +21,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build site
         run: python3 build.py https://skyflight-deals.github.io
+      - name: Social preview image
+        run: |
+          pip install --quiet pillow
+          mkdir -p fonts
+          for w in Bold SemiBold Medium; do curl -sfL -o fonts/Poppins-$w.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$w.ttf || true; done
+          FONT_DIR=fonts BRAND_OUT=site/assets python3 brand/make_brand.py og || echo "preview image skipped"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
