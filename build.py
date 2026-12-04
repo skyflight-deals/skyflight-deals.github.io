@@ -232,7 +232,7 @@ def head(title, desc, path, extra_schema=None, depth=0):
       var script = document.createElement("script");
       script.async = 1;
       script.setAttribute("data-cmp-ab","2");
-      script.src = 'https://emrldco.com/NjExNDEw.js?t=611410';
+      script.src = 'https://emrldco.com/NjExNDMy.js?t=611432';
       document.head.appendChild(script);
   }})();
 </script>
