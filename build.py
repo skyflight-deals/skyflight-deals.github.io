@@ -363,7 +363,7 @@ def head(title, desc, path, extra_schema=None, depth=0):
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="{up}index.html">Sky<span>Flight</span> Deals</a>
-  <nav><a href="{up}flights/index.html">Routes</a><a href="{up}guides/index.html">Travel guides</a><a href="{up}about.html">About</a></nav>
+  <nav><a href="{up}flights/index.html">Routes</a><a href="{up}guides/index.html">Travel guides</a><a href="{up}esim/index.html">Travel eSIM</a><a href="{up}about.html">About</a></nav>
 </div></header>
 """
 
@@ -377,7 +377,8 @@ def foot(depth=0):
       <a href="{up}flights/dxb-to-lhe.html">Dubai to Lahore</a>
       <a href="{up}flights/dxb-to-khi.html">Dubai to Karachi</a>
       <a href="{up}flights/dxb-to-isb.html">Dubai to Islamabad</a>
-      <a href="{up}flights/lhe-to-jed.html">Lahore to Jeddah</a></div>
+      <a href="{up}flights/lhe-to-jed.html">Lahore to Jeddah</a>
+      <a href="{up}esim/index.html">Travel eSIM guide</a></div>
     <div><strong>Site</strong>
       <a href="{up}about.html">About</a>
       <a href="{up}affiliate-disclosure.html">Affiliate disclosure</a>
@@ -457,6 +458,8 @@ for f, t, dur, airlines, note in ROUTES:
         (f"When is the cheapest time to fly from {fc} to {tc}?", "Mid-week departures and dates away from Eid, school holidays and year-end are usually cheapest. Use the price calendar to compare a whole month."),
         (f"Which airport do flights to {tc} arrive at?", f"Flights land at {ta} ({t})."),
     ]
+    _esim_map = {"JED": "saudi-arabia", "RUH": "saudi-arabia", "IST": "turkey", "LHR": "united-kingdom", "MAN": "united-kingdom", "KUL": "malaysia", "BKK": "thailand"}
+    esim_box = (f'<div class="cta"><strong>Stay connected in {tc}</strong><p>Get mobile data the moment you land with a travel eSIM. No SIM card or airport queue needed.</p><a class="btn" href="../esim/{_esim_map[t]}.html">Compare eSIM plans</a></div>' if t in _esim_map else "")
     related = [r for r in ROUTES if (r[0] == f or r[1] == t) and (r[0], r[1]) != (f, t)][:6]
     body = f"""
 <div class="hero small"><div class="wrap">
@@ -486,6 +489,7 @@ for f, t, dur, airlines, note in ROUTES:
     </ul>
   </section>
   <section class="widget-slot" data-widget>Live price calendar loads here once your affiliate widget is added.</section>
+  {esim_box}
   {faq_html(faqs)}
   <section><h2>Related routes</h2><div class="routes">{''.join(route_card(a,b,'../') for a,b,*_ in related)}</div></section>
 </main>
@@ -573,6 +577,134 @@ for path, (t, d, b) in static.items():
 
 write("404.html", head(f"Page not found | {SITE}", "Page not found.", "404.html") +
       '<div class="hero small"><div class="wrap"><h1>Page not found</h1><p>Try a <a style="color:#ffb703" href="index.html">new flight search</a>.</p></div></div>' + foot())
+
+# ---------------------------------------------------------------- travel eSIM section
+import urllib.parse as _up
+def tp_link(campaign, program, url):
+    return ("https://tp.media/r?campaign_id=%s&marker=816723&p=%s&trs=611432&u=%s"
+            % (campaign, program, _up.quote(url, safe="")))
+
+ESIM_BRANDS = {
+    "airalo": {"name": "Airalo", "c": 541, "p": 8310, "home": "https://www.airalo.com",
+               "pitch": "The largest eSIM store, with plans for 200+ countries and regions. A safe default for most trips.",
+               "best": "Best all-rounder"},
+    "yesim": {"name": "Yesim", "c": 224, "p": 5998, "home": "https://yesim.tech",
+              "pitch": "Offers country, regional and unlimited-data plans, plus a pay-as-you-go option. Good for heavy data use and hotspot.",
+              "best": "Best for heavy data"},
+    "saily": {"name": "Saily", "c": 629, "p": 8979, "home": "https://saily.com",
+              "pitch": "Made by Nord Security, the team behind NordVPN. One reusable eSIM you can top up for different countries.",
+              "best": "Best for security-minded travellers"},
+}
+
+# slug: (name, intro, tips, airalo_url, yesim_url, related_route_slugs)
+ESIM_DEST = {
+    "saudi-arabia": ("Saudi Arabia", "Staying connected during Umrah, a family visit or a work trip to Saudi Arabia is much easier with an eSIM. You can set it up before you fly and have data as soon as you land in Jeddah, Madinah or Riyadh.",
+        ["Install the eSIM before you leave home, while you have Wi-Fi.", "Data is very useful in Makkah and Madinah for maps, ride apps and staying in touch with your group.", "Keep your home SIM active for calls and bank messages if your phone supports two SIMs."],
+        "https://www.airalo.com/saudi-arabia-esim", "https://yesim.tech/country/saudi-arabia/", ["lhe-to-jed", "khi-to-jed", "dxb-to-jed"]),
+    "turkey": ("Türkiye", "Türkiye is one of the most popular holiday destinations from the UAE and Pakistan. An eSIM gives you mobile data from the moment you land in Istanbul, without hunting for a local SIM shop.",
+        ["Buy a plan that covers your whole stay, as Istanbul trips often use lots of maps and translation data.", "If you visit several cities, check the plan covers the whole country.", "Hotspot lets you share data with family members."],
+        "https://www.airalo.com/turkey-esim", "https://yesim.tech/country/turkey/", ["dxb-to-ist"]),
+    "united-kingdom": ("United Kingdom", "Visiting family, studying or travelling for work in the UK? An eSIM gives you data on arrival at Heathrow or Manchester, so you can order a taxi or message family straight away.",
+        ["Install the eSIM at home and switch it on when you land.", "For longer stays such as studies, compare eSIM plans with a local monthly SIM.", "Check that your phone is unlocked before you buy."],
+        "https://www.airalo.com/united-kingdom-esim", "https://yesim.tech/country/united-kingdom/", ["dxb-to-lhr", "dxb-to-man"]),
+    "malaysia": ("Malaysia", "From Kuala Lumpur to Langkawi, an eSIM keeps you online across Malaysia for maps, ride-hailing and staying in touch with home.",
+        ["Ride-hailing apps are widely used in Malaysia, so mobile data on arrival is very useful.", "Choose a plan with enough data for navigation and video calls.", "Regional Asia plans can be handy if you also visit Singapore or Thailand."],
+        "https://www.airalo.com/malaysia-esim", "https://yesim.tech/country/malaysia/", ["dxb-to-kul"]),
+    "thailand": ("Thailand", "Thailand is a favourite holiday spot for UAE residents. An eSIM means you can get online at the airport in Bangkok or Phuket without queuing for a SIM card.",
+        ["Install before you fly and turn on data roaming for the eSIM line when you land.", "Island hopping uses lots of maps and booking apps, so pick a plan with enough data.", "Consider a regional Asia plan if your trip covers several countries."],
+        "https://www.airalo.com/thailand-esim", "https://yesim.tech/country/thailand/", ["dxb-to-bkk"]),
+    "georgia": ("Georgia", "Tbilisi and Batumi are popular short breaks from the Gulf. With an eSIM you can navigate, book taxis and share photos from the moment you arrive.",
+        ["Short trips usually need only a small data plan.", "Mountain areas may have weaker coverage, so download offline maps too.", "Check whether the plan includes hotspot if travelling as a family."],
+        "https://www.airalo.com/georgia-esim", "https://yesim.tech/country/georgia/", []),
+    "azerbaijan": ("Azerbaijan", "Baku is a popular city break from the UAE. An eSIM gives you instant data for maps, ride apps and translation.",
+        ["Install the eSIM before your flight while on home Wi-Fi.", "A small plan is usually enough for a long weekend.", "Keep a screenshot of your hotel address in case you lose signal."],
+        "https://www.airalo.com/azerbaijan-esim", "https://yesim.tech/country/azerbaijan/", []),
+    "egypt": ("Egypt", "Whether you are visiting Cairo, the pyramids or the Red Sea coast, an eSIM keeps you connected without needing a local SIM.",
+        ["Choose a plan that covers your whole trip, including any Nile or Red Sea excursions.", "Download offline maps for areas with weaker signal.", "Check that your phone is unlocked and supports eSIM before buying."],
+        "https://www.airalo.com/egypt-esim", "https://yesim.tech/country/egypt/", []),
+    "europe": ("Europe", "Touring several European countries? A regional Europe eSIM covers many countries with one plan, so you do not need a new SIM at every border.",
+        ["Check the list of countries included in the regional plan before you buy.", "Switzerland and the UK are not included in every Europe plan, so check if they are on your route.", "For a single-country trip, a country plan can be better value."],
+        "https://www.airalo.com/europe-esim", "https://yesim.tech", ["dxb-to-lhr"]),
+}
+
+ESIM_FAQ = [
+    ("What is a travel eSIM?", "An eSIM is a digital SIM built into your phone. You buy a data plan online, scan a QR code or install it through an app, and get mobile data abroad without a physical SIM card."),
+    ("Does my phone support eSIM?", "Most recent iPhones and many recent Samsung, Google Pixel and other Android phones support eSIM. The phone must also be unlocked. Check your phone's settings or the eSIM provider's compatibility list before buying."),
+    ("Can I keep my home number while using an eSIM?", "On phones that support two SIMs at once, yes. You can keep your normal SIM for calls and messages and use the eSIM for data."),
+    ("When should I install the eSIM?", "Install it before you travel, while you are on Wi-Fi, and switch it on when you land."),
+]
+
+def esim_cta(brand_key, url):
+    br = ESIM_BRANDS[brand_key]
+    return f'<a class="btn" href="{e(tp_link(br["c"], br["p"], url))}" target="_blank" rel="sponsored nofollow noopener">See {br["name"]} plans</a>'
+
+def esim_cards(up, dest=None):
+    cards = []
+    for k, br in ESIM_BRANDS.items():
+        if dest:
+            url = {"airalo": dest[3], "yesim": dest[4]}.get(k) or br["home"]
+        else:
+            url = br["home"]
+        cards.append(f'<div class="card"><h3>{br["name"]}</h3><p class="small" style="margin:0 0 6px"><strong>{br["best"]}</strong></p><p>{e(br["pitch"])}</p><p style="margin-top:12px">{esim_cta(k, url)}</p></div>')
+    return '<div class="why">' + "".join(cards) + "</div>"
+
+DISCLOSURE = '<p class="small">We may earn a commission if you buy a plan through these links, at no extra cost to you. Plans, coverage and prices are set by each provider and can change.</p>'
+
+# hub
+hub_path = "esim/index.html"
+dest_links = "".join(f'<a class="route" href="{slug}.html"><div class="r">{e(v[0])} eSIM</div><div class="c">Travel data for {e(v[0])}</div><div class="go">See options →</div></a>' for slug, v in ESIM_DEST.items())
+hub_body = f"""
+<div class="hero small"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> › Travel eSIM</p>
+  <h1>Travel eSIM: stay connected abroad without a SIM card</h1>
+  <p>Get mobile data the moment you land. Compare trusted eSIM providers and pick the right plan for your trip.</p>
+</div></div>
+<main class="wrap content">
+  <section><h2>Compare eSIM providers</h2>{esim_cards("../")}{DISCLOSURE}</section>
+  <section><h2>Choose your destination</h2><div class="routes">{dest_links}</div></section>
+  <section class="article"><h2>How a travel eSIM works</h2>
+    <ol><li>Check your phone supports eSIM and is unlocked.</li>
+    <li>Choose a plan for your destination and buy it online.</li>
+    <li>Install it on Wi-Fi before you travel, using the QR code or the provider's app.</li>
+    <li>When you land, switch on the eSIM line and turn on data roaming for it.</li></ol>
+    <h2>eSIM or local SIM?</h2>
+    <p>An eSIM is quicker: no shop, no queue and no swapping cards. A local SIM can sometimes be cheaper for long stays. For most short trips and holidays, an eSIM is the easiest choice.</p>
+  </section>
+  {faq_html(ESIM_FAQ)}
+</main>
+"""
+write(hub_path, head("Travel eSIM Guide: Compare Airalo, Yesim and Saily | " + SITE,
+                     "Compare travel eSIM providers Airalo, Yesim and Saily. Get mobile data abroad without a SIM card, for Saudi Arabia, Türkiye, the UK, Europe and more.",
+                     hub_path, [faq_schema(ESIM_FAQ), crumbs_schema([("Home", ""), ("Travel eSIM", hub_path)])], 1) + hub_body + foot(1))
+urls.append(hub_path)
+
+for slug, d in ESIM_DEST.items():
+    name, intro, tips, a_url, y_url, rel = d
+    path = f"esim/{slug}.html"
+    faqs = [
+        (f"Can I use an eSIM in {name}?", f"Yes. Airalo, Yesim and Saily all sell plans that work in {name}, provided your phone supports eSIM and is unlocked."),
+        (f"When should I buy my {name} eSIM?", "Buy and install it a day or two before you travel, while on Wi-Fi, then switch it on when you land."),
+    ]
+    rel_html = ""
+    if rel:
+        rel_html = '<section><h2>Flights</h2><div class="routes">' + "".join(route_card(*s.upper().split("-TO-"), up="../") for s in rel) + "</div></section>"
+    body = f"""
+<div class="hero small"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Travel eSIM</a> › {e(name)}</p>
+  <h1>Best eSIM for {e(name)}</h1>
+  <p>{e(intro)}</p>
+</div></div>
+<main class="wrap content">
+  <section><h2>{e(name)} eSIM options</h2>{esim_cards("../", d)}{DISCLOSURE}</section>
+  <section class="article"><h2>Tips for using an eSIM in {e(name)}</h2><ul>{"".join(f"<li>{e(t)}</li>" for t in tips)}</ul></section>
+  {rel_html}
+  {faq_html(faqs)}
+</main>
+"""
+    write(path, head(f"Best eSIM for {name}: Travel Data Plans Compared | {SITE}",
+                     f"Compare eSIM plans for {name} from Airalo, Yesim and Saily. Get mobile data on arrival without a local SIM card.",
+                     path, [faq_schema(faqs), crumbs_schema([("Home", ""), ("Travel eSIM", hub_path), (name, path)])], 1) + body + foot(1))
+    urls.append(path)
 
 # Sitemap + robots
 sm = "\n".join(f"  <url><loc>{BASE}/{'' if u=='index.html' else u}</loc><lastmod>{TODAY}</lastmod></url>" for u in urls)
