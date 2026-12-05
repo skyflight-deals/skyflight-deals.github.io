@@ -56,6 +56,17 @@ ROUTES = [
     ("LHE", "DXB", "about 3 hours", GULF_PK, "The return leg for Lahore travellers heading back to the UAE."),
     ("DOH", "LHE", "about 3 hours 30 minutes", "Qatar Airways and PIA", "A key route for Pakistanis working in Qatar, with non-stop flights most days of the week."),
     ("RUH", "ISB", "about 4 hours 30 minutes", "Saudia, flynas, PIA and Airblue", "A busy route for workers and families travelling between Riyadh and the Islamabad and Rawalpindi area."),
+    ("SHJ", "ISB", "about 3 hours 10 minutes", "Air Arabia and PIA", "A popular budget option for Islamabad and Rawalpindi travellers from the Northern Emirates."),
+    ("SHJ", "MUX", "about 2 hours 40 minutes", "Air Arabia", "A direct budget link to southern Punjab from Sharjah."),
+    ("SHJ", "SKT", "about 3 hours", "Air Arabia", "Handy for families in Sialkot, Gujranwala and Gujrat, flying from Sharjah."),
+    ("AUH", "KHI", "about 2 hours 15 minutes", "Etihad, Air Arabia Abu Dhabi and PIA", "A short hop for Abu Dhabi and Al Ain residents heading to Karachi."),
+    ("KHI", "DXB", "about 2 hours 15 minutes", GULF_PK, "The return leg for Karachi travellers heading back to Dubai."),
+    ("ISB", "DXB", "about 3 hours 15 minutes", GULF_PK, "The return leg for Islamabad and Rawalpindi travellers heading back to Dubai."),
+    ("DXB", "JED", "about 2 hours 50 minutes", "Emirates, flydubai and Saudia", "Popular with Umrah travellers and families based in the UAE."),
+    ("DXB", "RUH", "about 1 hour 50 minutes", "Emirates, flydubai, Saudia and flynas", "A short business and family route between the two Gulf capitals."),
+    ("DOH", "KHI", "about 2 hours 30 minutes", "Qatar Airways and PIA", "Busy with Pakistani workers and families living in Qatar."),
+    ("DOH", "ISB", "about 3 hours", "Qatar Airways and PIA", "Connects Qatar with Islamabad, Rawalpindi and northern Pakistan."),
+    ("RUH", "LHE", "about 4 hours 15 minutes", "Saudia and PIA", "A key route for Pakistanis working in Riyadh and the central region."),
 ]
 
 GUIDES = [
@@ -203,6 +214,91 @@ GUIDES = [
             ("Is a direct flight better than a cheaper connecting flight with children?", "Usually, yes. A direct flight avoids a second boarding, a connection risk and extra waiting time, which matters more with young children than a small price difference."),
             ("Can I get a bassinet seat for my baby?", "Many airlines offer bassinet positions on longer aircraft, but they are limited and depend on the baby's size and the aircraft. Request one as early as possible through the airline."),
             ("How early should families arrive at the airport?", "Allow more time than you would travelling alone. Check the airline's recommended check-in time and add extra time for strollers, queues and children's needs."),
+        ],
+    },
+    {
+        "slug": "cheap-flights-to-pakistan-for-eid",
+        "title": "Cheap Flights to Pakistan for Eid: When to Book and How to Save",
+        "desc": "How to find cheaper Eid flights from the UAE, Saudi Arabia and Qatar to Lahore, Karachi, Islamabad and Peshawar, and when to book.",
+        "body": """
+<p>Eid is the busiest time of year on flights to Pakistan. Thousands of families travel in the same few days, so seats sell fast and fares rise. You can still keep the cost down with some planning.</p>
+<h2>Book earlier than you think</h2>
+<p>For Eid travel, the best fares usually go two to three months ahead. Waiting until the last two weeks almost always means paying more, especially on Thursday and Friday departures. As soon as your leave is confirmed, start comparing.</p>
+<h2>Shift your dates by a few days</h2>
+<p>Flying three to five days before the rush, or returning a few days after Eid, can make a big difference. The day before Eid and the first day back to work are usually the most expensive.</p>
+<h2>Compare all nearby airports</h2>
+<ul>
+<li>In the UAE, compare Dubai, Sharjah and Abu Dhabi.</li>
+<li>In Pakistan, check the city closest to your family as well as the bigger airports. Sialkot, Multan and Peshawar are sometimes cheaper than Lahore or Islamabad.</li>
+<li>Consider flying into one city and out of another if it suits your plans.</li>
+</ul>
+<h2>Watch the baggage</h2>
+<p>Eid trips often mean gifts and heavy bags. A low fare without checked baggage can end up costing more once you add luggage, so always compare the total price.</p>
+<h2>Popular Eid routes</h2>
+<p>Start your search with <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a>, <a href="../flights/dxb-to-khi.html">Dubai to Karachi</a>, <a href="../flights/shj-to-pew.html">Sharjah to Peshawar</a> or <a href="../flights/doh-to-isb.html">Doha to Islamabad</a>.</p>
+""",
+        "faq": [
+            ("When should I book flights to Pakistan for Eid?", "For the best choice and prices, book two to three months before Eid. Prices usually rise sharply in the final few weeks."),
+            ("Which days are cheapest to fly around Eid?", "Departures a few days before the main rush and returns a few days after Eid are usually cheaper than the days immediately around it."),
+        ],
+    },
+    {
+        "slug": "direct-vs-connecting-flights-uae-to-pakistan",
+        "title": "Direct vs Connecting Flights from the UAE to Pakistan",
+        "desc": "Should you pay more for a direct flight or save with a connection? A simple guide for UAE to Pakistan travellers.",
+        "body": """
+<p>Most routes between the UAE and Pakistan have direct flights, but connecting options sometimes appear at lower prices. Here is how to decide which is better for your trip.</p>
+<h2>Why direct flights are usually best</h2>
+<ul>
+<li>The journey is short, usually two to three hours, so a connection can double or triple your travel time.</li>
+<li>There is less risk of missed connections or delayed bags.</li>
+<li>They are easier for families with children and elderly parents.</li>
+</ul>
+<h2>When a connection can make sense</h2>
+<ul>
+<li>When the saving is large and you are travelling alone with light luggage.</li>
+<li>When no direct flight goes to the city you need on your dates.</li>
+<li>When you want to combine the trip with a stop in another city.</li>
+</ul>
+<h2>Things to check before booking a connection</h2>
+<ul>
+<li>Is it one ticket? A single ticket protects you if the first flight is delayed.</li>
+<li>How long is the layover? Very short connections are risky; very long ones are tiring.</li>
+<li>Will your bags be checked through to your final destination?</li>
+<li>Do you need a visa or transit permission for the connecting country?</li>
+</ul>
+<h2>Compare both in one search</h2>
+<p>Our search shows direct and connecting options side by side. Try <a href="../flights/dxb-to-isb.html">Dubai to Islamabad</a> or <a href="../flights/auh-to-khi.html">Abu Dhabi to Karachi</a> and compare total travel time as well as price.</p>
+""",
+        "faq": [
+            ("Are there direct flights from Dubai to Pakistan?", "Yes. Several airlines fly non-stop from Dubai to major Pakistani cities including Lahore, Karachi, Islamabad, Peshawar, Multan and Sialkot."),
+            ("Is a connecting flight cheaper than a direct flight to Pakistan?", "Sometimes, but not always. Compare the total price and travel time, and check that the trip is booked on one ticket."),
+        ],
+    },
+    {
+        "slug": "saudi-arabia-to-pakistan-flights-guide",
+        "title": "Saudi Arabia to Pakistan Flights: Tips for Workers and Families",
+        "desc": "Practical tips for cheaper flights from Riyadh, Jeddah and Dammam to Lahore, Karachi and Islamabad.",
+        "body": """
+<p>Saudi Arabia is home to a large Pakistani community, and flights home are one of the biggest yearly costs for many families. These tips help you find better fares.</p>
+<h2>Choose the right Saudi airport</h2>
+<p>Riyadh, Jeddah and Dammam all have flights to Pakistan. If you live between two cities, compare both, as prices can differ a lot on the same dates.</p>
+<h2>Avoid the busiest periods</h2>
+<ul>
+<li>Fares rise around Eid, school holidays and the end of Ramadan.</li>
+<li>After Hajj season, flights from Jeddah can be very busy.</li>
+<li>Mid-week departures are often cheaper than weekends.</li>
+</ul>
+<h2>Low-cost or full-service?</h2>
+<p>Low-cost airlines can be much cheaper, but checked bags and meals usually cost extra. If you are carrying gifts or heavy luggage home, add the bag price before you compare.</p>
+<h2>Keep your documents ready</h2>
+<p>Make sure your passport, residence permit and any exit and re-entry permission are valid for your travel dates before you book. Check the latest rules with the official authorities, as they can change.</p>
+<h2>Popular routes</h2>
+<p>See <a href="../flights/ruh-to-lhe.html">Riyadh to Lahore</a> and <a href="../flights/ruh-to-isb.html">Riyadh to Islamabad</a>, or Umrah routes like <a href="../flights/lhe-to-jed.html">Lahore to Jeddah</a>.</p>
+""",
+        "faq": [
+            ("Which airlines fly from Saudi Arabia to Pakistan?", "Airlines that have served these routes include Saudia, PIA, flynas and Airblue. Schedules change, so search your dates to see current options."),
+            ("What is the cheapest month to fly from Saudi Arabia to Pakistan?", "Months away from Eid, Hajj and school holidays are usually cheapest. Use the price calendar to compare a whole month."),
         ],
     },
 ]
@@ -456,7 +552,7 @@ home = head(f"{SITE} | Compare Cheap Flights from UAE, Pakistan & Worldwide",
       <div class="card"><h3>Honest tips</h3><p>Guides on when to book, which airport to use and how to avoid baggage fees.</p></div>
     </div></section>
   <section><h2>Latest travel guides</h2>
-    <div class="why">{''.join(f'<a class="card" href="guides/{g["slug"]}.html"><h3>{e(g["title"])}</h3><p>{e(g["desc"])}</p></a>' for g in GUIDES[:3])}</div></section>
+    <div class="why">{''.join(f'<a class="card" href="guides/{g["slug"]}.html"><h3>{e(g["title"])}</h3><p>{e(g["desc"])}</p></a>' for g in GUIDES[::-1][:3])}</div></section>
 </main>
 """ + foot()
 write("index.html", home)
