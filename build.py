@@ -29,6 +29,7 @@ AIRPORTS = {
     "DOH": ("Doha", "Hamad International Airport", "Qatar"),
     "BKK": ("Bangkok", "Suvarnabhumi Airport", "Thailand"),
     "RUH": ("Riyadh", "King Khalid International Airport", "Saudi Arabia"),
+    "DMM": ("Dammam", "King Fahd International Airport", "Saudi Arabia"),
 }
 
 GULF_PK = "Emirates, flydubai, PIA and Airblue"
@@ -67,6 +68,8 @@ ROUTES = [
     ("DOH", "KHI", "about 2 hours 30 minutes", "Qatar Airways and PIA", "Busy with Pakistani workers and families living in Qatar."),
     ("DOH", "ISB", "about 3 hours", "Qatar Airways and PIA", "Connects Qatar with Islamabad, Rawalpindi and northern Pakistan."),
     ("RUH", "LHE", "about 4 hours 15 minutes", "Saudia and PIA", "A key route for Pakistanis working in Riyadh and the central region."),
+    ("DMM", "KHI", "about 2 hours 45 minutes", "flynas, Fly Jinnah and PIA", "A direct link for Pakistanis living and working in Dammam, Khobar and the Eastern Province."),
+    ("JED", "LHE", "about 5 hours", "Saudia, PIA, Airblue, AirSial and Fly Jinnah", "The return leg for Umrah travellers and workers heading home to Punjab from Jeddah."),
 ]
 
 GUIDES = [
@@ -299,6 +302,46 @@ GUIDES = [
         "faq": [
             ("Which airlines fly from Saudi Arabia to Pakistan?", "Airlines that have served these routes include Saudia, PIA, flynas and Airblue. Schedules change, so search your dates to see current options."),
             ("What is the cheapest month to fly from Saudi Arabia to Pakistan?", "Months away from Eid, Hajj and school holidays are usually cheapest. Use the price calendar to compare a whole month."),
+        ],
+    },
+    {
+        "slug": "first-time-flying-gulf-to-pakistan",
+        "title": "First Time Flying from the Gulf to Pakistan: A Step-by-Step Airport Guide",
+        "desc": "A calm, practical walkthrough for first-time flyers travelling from the UAE, Saudi Arabia or Qatar to Pakistan, from booking to arrival.",
+        "body": """
+<p>Your first flight home can feel stressful, especially if you are travelling alone, have just started a job in the Gulf, or are flying with family for the first time. The good news is that every airport follows the same basic steps. This guide walks you through them in order, so you know what to expect on the day.</p>
+<h2>Before you book</h2>
+<p>Check that the name on your ticket matches your passport exactly, including the spelling of every part of your name. A small mismatch can cause problems at check-in. Make sure your passport and your residence permit are valid for your whole trip, and confirm with your employer or sponsor if you need any permission to travel. Rules can change, so check the latest information with the official authorities rather than relying on what friends tell you.</p>
+<p>When you compare fares, look at the total price, not just the headline number. A cheap ticket without checked baggage can cost more once you add a bag, which matters if you are carrying gifts. Routes like <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a>, <a href="../flights/ruh-to-isb.html">Riyadh to Islamabad</a> and <a href="../flights/doh-to-khi.html">Doha to Karachi</a> have both low-cost and full-service options, so compare both.</p>
+<h2>The week before you fly</h2>
+<ul>
+<li><strong>Read your booking confirmation.</strong> Note the departure terminal, your baggage allowance and whether meals are included.</li>
+<li><strong>Weigh your bags at home.</strong> A cheap luggage scale saves arguments and repacking at the counter.</li>
+<li><strong>Check in online if the airline allows it.</strong> Many airlines open online check-in a day or two before departure, which can save time at the airport.</li>
+<li><strong>Save important numbers.</strong> Keep the airline contact number and the phone number of the person meeting you in Pakistan in your phone and on paper.</li>
+</ul>
+<h2>What to keep in your hand luggage</h2>
+<p>Keep everything you cannot lose in the bag that stays with you: passport, residence card, printed or saved ticket, phone, charger, any medicines you need, and a small amount of cash. Liquids, sharp objects and power banks have special rules, so check your airline's guidance before you pack. Power banks usually have to travel in hand luggage, not in checked bags.</p>
+<h2>On the day: step by step</h2>
+<ul>
+<li><strong>Arrive early.</strong> International flights from busy Gulf airports can have long queues, especially before Eid and holidays. Plan to arrive well before the time your airline recommends.</li>
+<li><strong>Check in and drop your bags.</strong> Show your passport and residence card. Keep your baggage tag receipt safe until you collect your bags.</li>
+<li><strong>Pass immigration.</strong> Have your passport ready and follow the signs for departures. Some airports have e-gates for residents; if you are unsure, join the staffed counter.</li>
+<li><strong>Go through security.</strong> Remove laptops, liquids and metal items when asked. Keep your boarding pass in your hand.</li>
+<li><strong>Find your gate.</strong> Check the departure screens, as gates can change. Boarding often closes well before departure, so do not wander too far.</li>
+</ul>
+<h2>On board</h2>
+<p>Most flights from the Gulf to Pakistan are short, so the time passes quickly. Fill in any arrival forms the crew hands out before landing, and keep your pen and passport within reach. If you feel nervous, tell the cabin crew; they help first-time flyers every day.</p>
+<h2>Arriving in Pakistan</h2>
+<p>After landing, follow the signs for arrivals and immigration, then baggage claim. Use your baggage tag to check you have the right bag, as many bags look alike. Customs rules apply to items such as electronics and large amounts of cash, so read the official guidance before you travel if you are bringing gifts. Arrival halls can be crowded, so agree a clear meeting point with your family in advance.</p>
+<h2>Flying back to the Gulf</h2>
+<p>Book your return with the same care. Return flights fill up after Eid and at the end of school holidays, so if your dates are fixed, book early. Check that your residence permit will still be valid on the day you return.</p>
+<p>Once you have done the journey once, it gets much easier. Start by comparing routes from your city, such as <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a>, and see which day of the week gives you the best total price.</p>
+""",
+        "faq": [
+            ("How early should I reach the airport for an international flight from the Gulf?", "Follow the time your airline recommends and add extra time on busy dates such as Eid and school holidays, when queues at check-in and immigration can be long."),
+            ("What documents do I need to fly from the UAE or Saudi Arabia to Pakistan?", "You will normally need your passport, your ticket and your residence card. Requirements can change, so check the latest rules with your airline and the official authorities before you travel."),
+            ("Can I carry a power bank on the plane?", "Power banks are usually allowed only in hand luggage, not in checked bags, and airlines may limit their size. Check your airline's rules before packing."),
         ],
     },
 ]
