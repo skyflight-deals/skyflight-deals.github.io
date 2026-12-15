@@ -70,6 +70,8 @@ ROUTES = [
     ("RUH", "LHE", "about 4 hours 15 minutes", "Saudia and PIA", "A key route for Pakistanis working in Riyadh and the central region."),
     ("DMM", "KHI", "about 2 hours 45 minutes", "flynas, Fly Jinnah and PIA", "A direct link for Pakistanis living and working in Dammam, Khobar and the Eastern Province."),
     ("JED", "LHE", "about 5 hours", "Saudia, PIA, Airblue, AirSial and Fly Jinnah", "The return leg for Umrah travellers and workers heading home to Punjab from Jeddah."),
+    ("RUH", "KHI", "about 3 hours 15 minutes", "Saudia, flynas and PIA", "A busy link for Pakistanis working in Riyadh and families travelling to Karachi and Sindh."),
+    ("DOH", "PEW", "about 3 hours", "Qatar Airways", "A direct route from Qatar to Peshawar, popular with workers and families from Khyber Pakhtunkhwa."),
 ]
 
 GUIDES = [
@@ -342,6 +344,48 @@ GUIDES = [
             ("How early should I reach the airport for an international flight from the Gulf?", "Follow the time your airline recommends and add extra time on busy dates such as Eid and school holidays, when queues at check-in and immigration can be long."),
             ("What documents do I need to fly from the UAE or Saudi Arabia to Pakistan?", "You will normally need your passport, your ticket and your residence card. Requirements can change, so check the latest rules with your airline and the official authorities before you travel."),
             ("Can I carry a power bank on the plane?", "Power banks are usually allowed only in hand luggage, not in checked bags, and airlines may limit their size. Check your airline's rules before packing."),
+        ],
+    },
+    {
+        "slug": "one-way-vs-return-tickets-gulf-pakistan",
+        "title": "One-Way or Return Ticket? How to Choose for Gulf–Pakistan Trips",
+        "desc": "When a one-way ticket makes sense, when a return saves money, and how workers, students and families flying between the Gulf and Pakistan can choose well.",
+        "body": """
+<p>If you live in the UAE, Saudi Arabia or Qatar and fly home to Pakistan, one question comes up every time: should you book a return ticket now, or two one-way tickets? There is no single right answer. It depends on how sure you are of your dates, how long you will stay, and what your airline and employer expect. This guide explains the trade-offs in plain language so you can decide with confidence.</p>
+<h2>How one-way and return fares are priced</h2>
+<p>On many routes between the Gulf and Pakistan, a return ticket is simply the price of two one-way flights added together. This is common with low-cost airlines, which price each flight separately. With full-service airlines, a return can sometimes cost less than two one-ways, but not always. The only way to know for your dates is to compare both options side by side. On a busy route such as <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a>, try searching a return trip and then two separate one-way trips, and compare the total price including baggage.</p>
+<h2>When a return ticket is usually the better choice</h2>
+<ul>
+<li><strong>Your dates are fixed.</strong> If you know exactly when your leave starts and ends, a return ticket locks in both flights at once.</li>
+<li><strong>You are travelling at a peak time.</strong> Return flights to the Gulf fill up quickly after Eid and at the end of school holidays. Booking the return leg early protects you from last-minute price jumps.</li>
+<li><strong>Your employer or sponsor asks for proof.</strong> Some employers want to see a confirmed return date before approving leave. Check what your company requires.</li>
+<li><strong>Entry rules may ask for onward travel.</strong> Some countries and airlines may ask visitors to show a return or onward ticket. Rules vary by passport and visa type, so check with your airline and the official authorities before you travel.</li>
+</ul>
+<h2>When two one-way tickets can work better</h2>
+<ul>
+<li><strong>Your return date is uncertain.</strong> If you may need to stay longer to care for a family member, attend a wedding or finish paperwork, a one-way ticket avoids change fees on a return leg you might not use.</li>
+<li><strong>You want to mix airlines.</strong> You might fly out on a low-cost airline from Sharjah and come back on a full-service airline with a bigger baggage allowance, because you will be carrying more on the way back.</li>
+<li><strong>You are flying into one city and out of another.</strong> For example, you could land in Islamabad to visit family in the north, then fly back from Lahore. One-way tickets make this kind of open-jaw trip simple.</li>
+<li><strong>You are relocating.</strong> Workers finishing a contract and students starting a course abroad often need only one direction.</li>
+</ul>
+<h2>Tips for Umrah and Saudi Arabia trips</h2>
+<p>Umrah travellers from Pakistan often book a package that includes return flights. If you are booking flights yourself, compare the return fare with one-way options, and remember that flights out of Jeddah can be busy at the end of popular travel periods. Routes such as <a href="../flights/jed-to-lhe.html">Jeddah to Lahore</a> have several airlines, so it is worth checking each one. Always confirm what your visa and package conditions say about travel dates before booking.</p>
+<h2>Watch the hidden costs</h2>
+<p>A cheaper headline fare can end up costing more. Before you choose, check these points for each ticket:</p>
+<ul>
+<li><strong>Baggage allowance.</strong> Low-cost one-way fares often include little or no checked baggage. Adding bags later can be expensive, especially on the trip home from Pakistan when bags are heavy with gifts and food.</li>
+<li><strong>Change and cancellation rules.</strong> A flexible fare costs more upfront but can save money if your plans move. Read the fare rules before you pay.</li>
+<li><strong>No-show rules.</strong> With some airlines, if you miss the first flight of a return ticket, the return leg may be cancelled automatically. If there is any chance you will not take the outbound flight, ask the airline how they handle it.</li>
+<li><strong>Payment and currency.</strong> Prices can look different depending on the currency and card you use. Compare the final amount on the payment page.</li>
+</ul>
+<h2>A simple way to decide</h2>
+<p>Ask yourself three questions. First, how sure am I of both dates? Second, will I need a different baggage allowance on each leg? Third, does my employer, sponsor or visa need a confirmed return? If you are sure of your dates and need proof of return, book a return. If your plans may change or you want different airlines each way, compare one-way tickets. If you are in Qatar, routes like <a href="../flights/doh-to-isb.html">Doha to Islamabad</a> are a good place to test both options.</p>
+<p>Whatever you choose, search a few different days. Moving your trip by a day or two often changes the price more than the choice between one-way and return.</p>
+""",
+        "faq": [
+            ("Is a return ticket always cheaper than two one-way tickets?", "Not always. Low-cost airlines usually price each flight separately, so a return is often just two one-way fares added together. Full-service airlines sometimes offer better return fares. Compare both for your dates."),
+            ("Can I fly to Pakistan on a one-way ticket from the UAE or Saudi Arabia?", "Residents returning home usually can, but rules depend on your passport, residence status and airline. Check with your airline and the official authorities before you book."),
+            ("What happens if I miss the first flight on a return ticket?", "With some airlines, missing the outbound flight can cancel the return leg. Read the fare rules or ask the airline before you travel if there is any chance your plans will change."),
         ],
     },
 ]
