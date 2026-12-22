@@ -72,6 +72,8 @@ ROUTES = [
     ("JED", "LHE", "about 5 hours", "Saudia, PIA, Airblue, AirSial and Fly Jinnah", "The return leg for Umrah travellers and workers heading home to Punjab from Jeddah."),
     ("RUH", "KHI", "about 3 hours 15 minutes", "Saudia, flynas and PIA", "A busy link for Pakistanis working in Riyadh and families travelling to Karachi and Sindh."),
     ("DOH", "PEW", "about 3 hours", "Qatar Airways", "A direct route from Qatar to Peshawar, popular with workers and families from Khyber Pakhtunkhwa."),
+    ("JED", "KHI", "about 4 hours", "Saudia, flynas, flyadeal, PIA, Airblue, AirSial and Fly Jinnah", "The return leg for Umrah pilgrims and workers heading home to Karachi and Sindh from Jeddah."),
+    ("JED", "ISB", "about 5 hours", "Saudia, PIA, Airblue, AirSial and Fly Jinnah", "A busy route home for Umrah travellers and workers from Islamabad, Rawalpindi and northern Pakistan."),
 ]
 
 GUIDES = [
@@ -386,6 +388,51 @@ GUIDES = [
             ("Is a return ticket always cheaper than two one-way tickets?", "Not always. Low-cost airlines usually price each flight separately, so a return is often just two one-way fares added together. Full-service airlines sometimes offer better return fares. Compare both for your dates."),
             ("Can I fly to Pakistan on a one-way ticket from the UAE or Saudi Arabia?", "Residents returning home usually can, but rules depend on your passport, residence status and airline. Check with your airline and the official authorities before you book."),
             ("What happens if I miss the first flight on a return ticket?", "With some airlines, missing the outbound flight can cancel the return leg. Read the fare rules or ask the airline before you travel if there is any chance your plans will change."),
+        ],
+    },
+    {
+        "slug": "ramadan-travel-tips-gulf-pakistan",
+        "title": "Flying During Ramadan: Practical Tips for Gulf–Pakistan Travellers",
+        "desc": "How to plan flights during Ramadan between the UAE, Saudi Arabia, Qatar and Pakistan: choosing flight times, fasting on the move, Umrah crowds and booking before Eid.",
+        "body": """
+<p>Many families in the UAE, Saudi Arabia and Qatar want to spend at least part of Ramadan with relatives in Pakistan, and many people in Pakistan plan Umrah during the holy month. Travelling while fasting is very doable, but it takes a little more planning than a normal trip. This guide covers how to pick your flight times, how to look after yourself on the journey, and how to avoid the rush that builds up towards Eid.</p>
+<h2>Why Ramadan changes the way you book</h2>
+<p>Demand on Gulf–Pakistan routes usually rises during Ramadan, and it climbs sharply in the last ten days as people head home for Eid. Umrah demand into Jeddah and Madinah is also high during the month, especially in its final days. Because of this, seats on popular days can sell out and fares often go up the closer you get to Eid. If you already know you will travel, it usually pays to search early and compare a few different dates. On a busy route such as <a href="../flights/dxb-to-lhe.html">Dubai to Lahore</a>, moving your trip by even one or two days can make a real difference.</p>
+<h2>Choosing the right flight time</h2>
+<p>When you are fasting, the time of your flight matters as much as the price. Think about where you will be at suhoor and iftar.</p>
+<ul>
+<li><strong>Early morning flights</strong> let you have suhoor at home before heading to the airport, and you land with the day still ahead of you. They suit people who feel tired later in the day.</li>
+<li><strong>Flights that land after iftar</strong> mean you break your fast on board or at the airport. Some airlines offer dates and water for iftar on board, but this varies, so pack your own just in case.</li>
+<li><strong>Late night flights</strong> after taraweeh can be quieter and are often popular with families, but arriving very late can be hard on children and older relatives.</li>
+<li><strong>Avoid tight connections.</strong> If you are not flying non-stop, give yourself enough time between flights so you are not rushing through an airport while fasting.</li>
+</ul>
+<h2>Fasting on the journey</h2>
+<p>Many travellers choose to keep their fast while flying, and many take the travel concession and make up the day later. That decision is personal, so ask a scholar you trust if you are unsure. Whatever you decide, a few simple habits help:</p>
+<ul>
+<li>Eat a balanced suhoor with slow-release foods and plenty of water, and go easy on very salty or fried food before a flight.</li>
+<li>Carry an empty water bottle through security and fill it after, so you are ready for iftar.</li>
+<li>Pack a few dates and a light snack in your hand luggage in case iftar falls while you are in the air or waiting at the gate.</li>
+<li>Remember that iftar time depends on where you are, not where you started. Prayer time apps that use your location can help.</li>
+<li>If you take regular medicine or have a health condition, speak to your doctor before deciding to fast while travelling.</li>
+</ul>
+<h2>Umrah travel during Ramadan</h2>
+<p>Umrah in Ramadan is very popular, so plan well ahead. If you are flying from Pakistan, routes such as <a href="../flights/lhe-to-jed.html">Lahore to Jeddah</a> are busy throughout the month. Make sure your visa, hotel and transport are confirmed before you pay for flights, and check the latest official requirements with your airline, travel agent and the Saudi authorities, as rules and procedures can change. Expect crowds at the airport and at the Haram, and keep some flexibility in your plans.</p>
+<h2>Booking around Eid</h2>
+<p>The exact date of Eid depends on the moon sighting, so it may not be confirmed until the last moment. This makes booking tricky. A few ways to handle it:</p>
+<ul>
+<li>Look at flexible fares that allow date changes, and read the change rules before you pay.</li>
+<li>Book your return to the Gulf early. Flights back after Eid often fill quickly because everyone returns to work and school at the same time.</li>
+<li>Compare nearby airports. Sharjah, Dubai and Abu Dhabi all have flights to Pakistan, and in Saudi Arabia you may have options from Riyadh, Jeddah or Dammam. For example, <a href="../flights/ruh-to-isb.html">Riyadh to Islamabad</a> is a popular choice for families in the central region.</li>
+<li>Check your employer's leave dates before you book, as public holiday dates may only be announced close to Eid.</li>
+</ul>
+<h2>At the airport</h2>
+<p>Airports can be crowded during Ramadan, especially in the evenings and in the days before Eid. Arrive with plenty of time, check your baggage allowance carefully if you are bringing gifts and food, and keep your documents easy to reach. Being patient and prepared makes the whole journey calmer for you and the people travelling with you.</p>
+<p>When you are ready, compare fares on a few dates and airports to find the best option for your Ramadan or Eid trip.</p>
+""",
+        "faq": [
+            ("Are flights more expensive during Ramadan?", "Demand often rises during Ramadan, especially in the last ten days before Eid, so fares on popular dates can go up. Searching early and comparing several dates usually helps you find a better price."),
+            ("Do airlines serve iftar on board?", "Some airlines offer dates or a snack at iftar time, but this depends on the airline and the flight. It is a good idea to carry your own dates and water in your hand luggage."),
+            ("Should I book my Eid flight before the date is confirmed?", "Because Eid depends on the moon sighting, many travellers book a flexible fare or choose dates with some margin. Read the change rules before you pay, and book your return to the Gulf early as those flights fill quickly."),
         ],
     },
 ]
