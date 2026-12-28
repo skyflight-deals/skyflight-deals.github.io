@@ -74,6 +74,8 @@ ROUTES = [
     ("DOH", "PEW", "about 3 hours", "Qatar Airways", "A direct route from Qatar to Peshawar, popular with workers and families from Khyber Pakhtunkhwa."),
     ("JED", "KHI", "about 4 hours", "Saudia, flynas, flyadeal, PIA, Airblue, AirSial and Fly Jinnah", "The return leg for Umrah pilgrims and workers heading home to Karachi and Sindh from Jeddah."),
     ("JED", "ISB", "about 5 hours", "Saudia, PIA, Airblue, AirSial and Fly Jinnah", "A busy route home for Umrah travellers and workers from Islamabad, Rawalpindi and northern Pakistan."),
+    ("LHE", "DOH", "about 3 hours 45 minutes", "Qatar Airways and PIA", "The return leg for Pakistani workers and families heading back to Qatar from Lahore."),
+    ("KHI", "SHJ", "about 2 hours 15 minutes", "Air Arabia and PIA", "A budget-friendly return route from Karachi to Sharjah and the Northern Emirates."),
 ]
 
 GUIDES = [
@@ -433,6 +435,38 @@ GUIDES = [
             ("Are flights more expensive during Ramadan?", "Demand often rises during Ramadan, especially in the last ten days before Eid, so fares on popular dates can go up. Searching early and comparing several dates usually helps you find a better price."),
             ("Do airlines serve iftar on board?", "Some airlines offer dates or a snack at iftar time, but this depends on the airline and the flight. It is a good idea to carry your own dates and water in your hand luggage."),
             ("Should I book my Eid flight before the date is confirmed?", "Because Eid depends on the moon sighting, many travellers book a flexible fare or choose dates with some margin. Read the change rules before you pay, and book your return to the Gulf early as those flights fill quickly."),
+        ],
+    },
+    {
+        "slug": "flying-with-elderly-parents-pakistan-gulf",
+        "title": "Flying with Elderly Parents Between Pakistan and the Gulf",
+        "desc": "Practical tips for bringing elderly parents from Pakistan to the UAE or Saudi Arabia, or taking them home: booking, wheelchair help, seats, medicines and arrival.",
+        "body": """
+<p>Many families in the UAE, Saudi Arabia and Qatar bring their parents from Pakistan for a long visit, for Umrah, or simply to spend Eid together. For older travellers, a short flight can still feel long and tiring. A little planning makes the whole journey calmer for them and for you.</p>
+<h2>Choose the simplest route</h2>
+<p>For elderly passengers, a non-stop flight is almost always worth it, even if a connecting fare looks slightly cheaper. A change of plane means more walking, more queues and more chances for something to go wrong. Pick the airport closest to your parents' home in Pakistan, and the airport closest to where you live in the Gulf, so the road journey at each end is short too. For example, families in Lahore heading to Dubai can compare direct <a href="../flights/lhe-to-dxb.html">Lahore to Dubai flights</a>, and families in Qatar can look at <a href="../flights/lhe-to-doh.html">Lahore to Doha flights</a>.</p>
+<h2>Pick a sensible flight time</h2>
+<p>Very early morning and late-night departures are common on Pakistan–Gulf routes. They can be cheap, but they also mean leaving home in the middle of the night. If your parents tire easily, a daytime flight is often the kinder choice, even if it costs a little more. Also think about who will collect them on arrival and when you can get to the airport after work.</p>
+<h2>Book wheelchair or mobility help early</h2>
+<p>Most airlines offer free assistance for passengers who find long walks or stairs difficult. This can include a wheelchair from check-in to the aircraft door and help through immigration at the other end. Request it when you book, or contact the airline at least a couple of days before departure, and mention it again at check-in. Even parents who walk well at home can find large airports tiring, so it is worth asking.</p>
+<h2>Seats, bags and comfort</h2>
+<ul>
+<li><strong>Seats:</strong> An aisle seat makes it easier to stand up and reach the washroom. If you are travelling with them, try to select seats together in advance.</li>
+<li><strong>Hand luggage:</strong> Keep it light. A small bag with medicines, documents, a shawl and a water bottle (filled after security) is enough.</li>
+<li><strong>Checked bags:</strong> Parents often carry gifts and food for the family. Check the baggage allowance on the ticket and weigh bags at home to avoid trouble at the counter.</li>
+<li><strong>Comfort:</strong> Loose clothes, comfortable shoes and a light jacket help, as cabins can feel cold.</li>
+</ul>
+<h2>Medicines and documents</h2>
+<p>Pack all regular medicines in hand luggage, in their original packaging, with a copy of the prescription. Rules about which medicines can be brought into the UAE, Saudi Arabia and Qatar are strict and can change, so check the official guidance for the country they are flying to before you pack. Keep passports, visas, tickets and any insurance papers together in one folder, and give your parents a written card with your phone number and address in case they need help.</p>
+<h2>Plan the arrival</h2>
+<p>Share the flight number with the person collecting them and track the flight on the day. Tell your parents exactly where you will meet them, such as the arrivals hall exit, so they do not have to search. If they are flying back to Pakistan, arrange for a relative to meet them there too.</p>
+<h2>Compare before you book</h2>
+<p>Fares change with Eid, school holidays and the day of the week, so compare a few dates and airlines before booking. Our guide to <a href="direct-vs-connecting-flights-uae-to-pakistan.html">direct vs connecting flights</a> can help you weigh up the options, and you can compare live fares on any of our route pages.</p>
+""",
+        "faq": [
+            ("Is wheelchair assistance free on flights between Pakistan and the Gulf?", "Most airlines provide mobility assistance at no extra charge, but you should request it in advance through the airline or your booking and confirm it again at check-in."),
+            ("Can elderly parents carry their medicines on the flight?", "Yes, regular medicines are usually carried in hand luggage with a prescription. Some medicines are restricted in Gulf countries, so check the official rules of the destination country before travelling."),
+            ("Is a direct or connecting flight better for elderly travellers?", "A direct flight is usually better because it avoids changing planes, long walks between gates and extra waiting time, even if a connecting fare is slightly cheaper."),
         ],
     },
 ]
